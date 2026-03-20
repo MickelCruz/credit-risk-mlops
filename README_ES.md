@@ -62,33 +62,6 @@ Eso significa que sin monitoreo el modelo estaría tomando decisiones con datos 
 
 ---
 
-## Cómo correrlo
-
-```bash
-git clone https://github.com/tu-usuario/credit-risk-mlops
-cd credit-risk-mlops
-docker compose up
-```
-
-API en `http://localhost:8000/docs`
-
-Para correrlo sin Docker:
-
-```bash
-python -m venv venv
-venv\Scripts\activate
-pip install -r requirements.txt
-
-# Descargar dataset de Kaggle → data/raw/
-# Ejecutar notebooks en orden: 01 → 02 → 03 → 04
-
-cd src && python -m uvicorn main:app --reload
-```
-
-> El dataset no está incluido (166 MB). Descargarlo de [Kaggle](https://www.kaggle.com/competitions/home-credit-default-risk/data) y colocarlo en `data/raw/`.
-
----
-
 ## Lo que viene
 
 - Logging de cada request de la API para monitoreo en tiempo real
@@ -98,4 +71,4 @@ cd src && python -m uvicorn main:app --reload
 
 ---
 
-**Mickel** — marzo 2026
+**Mickel** 

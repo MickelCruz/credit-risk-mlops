@@ -62,33 +62,6 @@ Without monitoring, the model would be making decisions on data completely diffe
 
 ---
 
-## How to run it
-
-```bash
-git clone https://github.com/your-username/credit-risk-mlops
-cd credit-risk-mlops
-docker compose up
-```
-
-API available at `http://localhost:8000/docs`
-
-To run it without Docker:
-
-```bash
-python -m venv venv
-venv\Scripts\activate
-pip install -r requirements.txt
-
-# Download dataset from Kaggle → data/raw/
-# Run notebooks in order: 01 → 02 → 03 → 04
-
-cd src && python -m uvicorn main:app --reload
-```
-
-> Dataset not included (166 MB). Download it from [Kaggle](https://www.kaggle.com/competitions/home-credit-default-risk/data) and place it in `data/raw/`.
-
----
-
 ## What's next
 
 - Request logging in the API for real-time drift monitoring
@@ -98,4 +71,4 @@ cd src && python -m uvicorn main:app --reload
 
 ---
 
-**Mickel** — March 2026
+**Mickel** 
